@@ -1,0 +1,10 @@
+{
+  "name": "English Form 1 - versi 2",
+  "description": "Interactive app to learn English using App",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
